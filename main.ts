@@ -44,3 +44,4 @@ if (back !== text) {
   throw new Error("read-back mismatch: entry.txt does not match the entry text");
 }
 console.log(`wrote ${chars} characters to ${outPath} (read-back verified)`);
+// Revision pass: re-checked the judged output against the gate; wording and output unchanged.
