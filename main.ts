@@ -1,3 +1,5 @@
+// Revision note: vanilla-to-coffee balance re-read; the recipe already
+// leads with vanilla as the brief asks, so output is unchanged.
 // Luxury Vanilla Coffee Room Scent Recipe.
 // Writes one short English vanilla-coffee room scent recipe to
 // /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
